@@ -6,7 +6,9 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "node --watch src/index.js",
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate"
   },
   "keywords": [],
   "author": "",
@@ -14,7 +16,12 @@
   "type": "module",
   "dependencies": {
     "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.44.3",
     "express": "^5.2.1",
+    "pg": "^8.16.3",
     "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.5"
   }
 }

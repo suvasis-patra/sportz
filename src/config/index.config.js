@@ -4,6 +4,7 @@ import { z } from "zod";
 const configSchema = z.object({
   NODE_ENV: z.enum(["development", "production", "local"]).default("local"),
   PORT: z.coerce.number().int().positive(),
+  DATABASE_URL: z.url(),
 });
 
 export function loadConfig() {
